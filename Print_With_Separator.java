@@ -1,3 +1,4 @@
+//Given two strings s1 and s2, and a separator symbol separator, print s1 and s2 with separator between them followed by a new line.
 import java.util.Scanner;
 
 class GFG {
@@ -11,4 +12,4 @@ class GFG {
         System.out.print(s1 + separator + s2);
         
     }
-}
+} 
