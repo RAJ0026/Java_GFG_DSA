@@ -8,5 +8,6 @@ class Type_Conversion {
         // code here
         int i = (int) d;
         System.out.println(i);
+        sc.close();
     }
 }
