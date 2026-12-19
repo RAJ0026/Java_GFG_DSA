@@ -11,6 +11,6 @@ class Print_With_Separator {
 
         // code here
         System.out.print(s1 + separator + s2);
-        
+        sc.close();
     }
 }

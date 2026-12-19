@@ -17,5 +17,6 @@ public class Decision_Making {
         else{
             System.out.println("Greater");
         }
+        sc.close();
     }
 }

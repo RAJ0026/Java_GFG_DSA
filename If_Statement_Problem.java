@@ -16,5 +16,6 @@ public class If_Statement_Problem {
             System.out.println("Big");
             System.out.println("Number");
         }
+        sc.close();
     }
 }

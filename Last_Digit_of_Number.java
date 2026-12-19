@@ -10,5 +10,6 @@ class Last_Digit_of_Number {
         // code here
         int lastDigit = Math.abs(n % 10);
         System.out.println(lastDigit);
+        sc.close();
     }
 }
