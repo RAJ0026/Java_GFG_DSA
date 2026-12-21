@@ -41,5 +41,6 @@ class TheArithmeticOperators
 
         // The below code prints the output
         System.out.println(p + " " + q + " " + r + " " + s + " " + t);
+        sc.close();
     }
 }

@@ -12,5 +12,6 @@ class SwapTwoNumbers {
         b = temp;
 
         System.out.println(a + " " + b);
+        sc.close();
     }
 }

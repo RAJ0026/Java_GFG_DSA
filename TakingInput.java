@@ -18,5 +18,7 @@ class TakingInput {
         System.out.println(s);
         System.out.println(n);
         System.out.println(ff);
+
+        sc.close();
     }
 }
